@@ -1,0 +1,27 @@
+pipeline {
+    agent any
+
+    stages {
+        stage('SCM sheckout') {
+            steps {
+                echo 'gitting from github'
+                echo 'sheckout completed'
+            }
+        }
+        stage('Build') {
+            steps {
+                echo 'build completed'
+            }
+        }
+        stage('Test') {
+            steps {
+                sh 'date'
+            }
+        }
+        stage('Deploy') {
+            steps {
+                echo 'deploy completed'
+            }
+        }
+    }
+}
